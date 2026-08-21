@@ -171,7 +171,7 @@ Não é necessário instalar PHP, Composer ou MySQL diretamente na máquina.
 ### Clonar o projeto
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/danifernandes/logistica-api.git
 cd logistica-api
 ```
 
